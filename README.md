@@ -26,7 +26,7 @@ La página tiene como objetivo ofrecer una experiencia de usuario intuitiva y at
 - **SweetAlert** para alerts con diseño más estético y animado.
 
 ## URL del Proyecto
-El proyecto puede visualizarse en la siguiente URL: [https://alexander5109.github.io/CursosStore-FrontendJS/](https://alexander5109.github.io/CursosStore-FrontendJS/)
+El proyecto puede visualizarse en la siguiente URL: [https://alexander5109.github.io/TalentoTech-FrontEnd-2024/](https://alexander5109.github.io/TalentoTech-FrontEnd-2024/)
 
 ## Instalación y Uso
 
@@ -37,4 +37,4 @@ git clone https://github.com/ecthelion5109/TalentoTech-FrontEndJS.git
 - Abrir el archivo `index.html` con un navegador.
 
 ### Opción 2: Descargar una release directamente
-Entregas: [https://github.com/ecthelion5109/TalentoTech-FrontEndJS/releases](https://github.com/ecthelion5109/TalentoTech-FrontEndJS/releases)
+Entregas: [https://github.com/alexander5109/TalentoTech-FrontEnd-2024/releases](https://github.com/alexander5109/TalentoTech-FrontEnd-2024/releases)
